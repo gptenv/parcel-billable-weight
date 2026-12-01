@@ -1,0 +1,35 @@
+{
+  "request": {
+    "mm3_per_gram": 5000,
+    "increment_g": 500,
+    "parcels": [
+      {
+        "length_mm": 300,
+        "width_mm": 200,
+        "height_mm": 100,
+        "actual_g": 650
+      },
+      {
+        "length_mm": 100,
+        "width_mm": 100,
+        "height_mm": 50,
+        "actual_g": 1120
+      }
+    ]
+  },
+  "result": {
+    "total_billable_g": 3000,
+    "parcels": [
+      {
+        "dimensional_g": 1200,
+        "billable_g": 1500,
+        "basis": "dimensional"
+      },
+      {
+        "dimensional_g": 100,
+        "billable_g": 1500,
+        "basis": "actual"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "mm3_per_gram": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000000
+    },
+    "increment_g": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000000
+    },
+    "parcels": {
+      "minItems": 1,
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "length_mm": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30000
+          },
+          "width_mm": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30000
+          },
+          "height_mm": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30000
+          },
+          "actual_g": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000000
+          }
+        },
+        "required": [
+          "length_mm",
+          "width_mm",
+          "height_mm",
+          "actual_g"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "mm3_per_gram",
+    "increment_g",
+    "parcels"
+  ],
+  "additionalProperties": false
+}
